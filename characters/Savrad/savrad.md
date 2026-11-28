@@ -19,7 +19,7 @@ THAC0 20
 
 ### Gear
 
-- ~6~ 4 healing potions
+- ~6~ ~4~ 3 healing potions
 - ~10~ 8 torches
 - ~10~ 8 days rations (used six days, but restocked)
 
