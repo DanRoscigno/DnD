@@ -15,7 +15,7 @@ AC 4
 THAC0 20
 
 ### Current XP:
-  - 5 Nov 2026 = 4,925
+  - 5 Nov 2026 = 5,100
 
 ### Gear
 
