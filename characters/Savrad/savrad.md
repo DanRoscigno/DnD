@@ -6,7 +6,7 @@ Hit Points: 1D8 +2
 ~Level 2: Rolled an 8, so Max HP is now 20~\
 **Level 3**: Rolled a 4, so Max HP is now 26
 
-Current HP: 26 - 2 (Twerky missed the Goblin and hit me!) = 24 -4 Larry's hug = 20 - 4 (fell down stairs, go boom) = 16 -1 thorn = 15 - 6 whacked my own foot = 9 - 3 = 6
+Current HP: 26 - 2 (Twerky missed the Goblin and hit me!) = 24 -4 Larry's hug = 20 - 4 (fell down stairs, go boom) = 16 -1 thorn = 15 - 6 whacked my own foot = 9 - 3 = 6 + 9 (potion) = 15
 
 AC 4
 
@@ -19,7 +19,7 @@ THAC0 20
 
 ### Gear
 
-- ~6~ ~4~ 3 healing potions
+- ~6~ ~4~ ~3~ 2 healing potions
 - ~10~ ~8~ 7 torches
 - ~10~ 8 days rations (used six days, but restocked)
 
